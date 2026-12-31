@@ -1,0 +1,33 @@
+import CenterMultiData274_47
+import CenterRowColDual43
+namespace RHE.CP49
+open RHE.CP50
+open scoped Matrix BigOperators
+open Matrix
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+def lag274_07_07_00_0343M : List (List ℤ) := [[0, 1], [0, 1]]
+def lag274_07_07_00_0343N : List (List ℤ) := [[0, 0, 1, 1], [0, 1, 0, 0], [1, 1, 0, 0]]
+def lag274_07_07_00_0343W : List (List ℤ) := [[1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0], [1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0], [0, 0, 1, 1, 0, 0, 0, 0, 0, 1, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0], [0, 0, 0, 1, 0, 0, 1, 1, 0, 0, 0, 0], [0, 0, 0, 0, 0, 1, 1, 0, -1, 0, 0, 0], [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1], [0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0], [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0]]
+theorem lag274_07_07_00_0343Norm (E : Matrix (Fin 3) (Fin 2) ℤ) (HE : matrixCornerOK32 E (fun i : Fin 3 => ([1, 2, 1] : List ℕ).getD i.val 0) (fun i : Fin 2 => ([2, 2] : List ℕ).getD i.val 0) (fun i : Fin 3 => ([4, 1, 2] : List ℤ).getD i.val 0) (fun i : Fin 2 => ([2, 2] : List ℤ).getD i.val 0) (-16)) :
+ ∃ x, normMat35 (cornerFillMat19 (r:=9) (c:=10) (decMat50 12 12 lag274_07_07_00_0343W) E) x := by
+ refine ⟨(fun i : Fin 12 => ([385, 390, 252, 252, 381, 298, 333, 113, -105, 241, 262, 276] : List ℤ).getD i.val 0),?_⟩
+ apply rowColDualNorm43 (r:=9) (c:=10) (q:=3) (p:=2) (decMat50 12 12 lag274_07_07_00_0343W) (fun i : Fin 3 => ([1, 2, 1] : List ℕ).getD i.val 0) (fun i : Fin 2 => ([2, 2] : List ℕ).getD i.val 0) (fun i : Fin 3 => ([4, 1, 2] : List ℤ).getD i.val 0) (fun i : Fin 2 => ([2, 2] : List ℤ).getD i.val 0) (-16) (fun i : Fin 12 => ([385, 390, 252, 252, 381, 298, 333, 113, -105, 241, 262, 276] : List ℤ).getD i.val 0) (1) (-134144) (fun i : Fin 3 => ([838177, 0, 257816] : List ℤ).getD i.val 0) (fun i : Fin 2 => ([-133599, -133599] : List ℤ).getD i.val 0) (by decide) (by decide) (by decide) ?_ (by decide) E HE
+ intro j
+ fin_cases j <;> decide
+theorem jx274Pair07_07_00_0347 : histPairGeneral24 targetI274_23 jx274A0747 jx274R07_0747 [[0, 1], [0, 1]] [[0, 0, 1, 1], [0, 1, 0, 0], [1, 1, 0, 0]] rejectCheck28=true := by
+ change histPairGeneral24 targetI274_23 jx274A0747 jx274R07_0747 lag274_07_07_00_0343M lag274_07_07_00_0343N rejectCheck28=true
+ apply pairCoverNorm37 targetI274_23 jx274R07_0747 jx274A0747 lag274_07_07_00_0343M lag274_07_07_00_0343N (by decide) (by decide) (by decide) (by decide)
+ intro X HX
+ have hc : (fun i : Fin 3 => (pairCap29 targetI274_23 jx274A0747 lag274_07_07_00_0343M lag274_07_07_00_0343N).getD i.val 0) = (fun i : Fin 3 => ([1, 2, 1] : List ℕ).getD i.val 0) := by funext i; fin_cases i <;> decide
+ have hd : pairD29 targetI274_23 jx274A0747 lag274_07_07_00_0343M lag274_07_07_00_0343N = (fun i : Fin 2 => ([2, 2] : List ℕ).getD i.val 0) := by funext i; fin_cases i <;> decide
+ have hu : decVec50 3 (pairU29 targetI274_23 jx274A0747 lag274_07_07_00_0343M lag274_07_07_00_0343N) = (fun i : Fin 3 => ([4, 1, 2] : List ℤ).getD i.val 0) := by funext i; fin_cases i <;> decide
+ have hv : pairV29 targetI274_23 jx274A0747 lag274_07_07_00_0343M lag274_07_07_00_0343N = (fun i : Fin 2 => ([2, 2] : List ℤ).getD i.val 0) := by funext i; fin_cases i <;> decide
+ have hz : pairZ29 targetI274_23 jx274R07_0747 jx274A0747 lag274_07_07_00_0343M lag274_07_07_00_0343N = (-16) := by decide
+ have hw : pairW29 targetI274_23 jx274A0747 lag274_07_07_00_0343M lag274_07_07_00_0343N=lag274_07_07_00_0343W := by decide
+ change matrixCornerOK32 X (fun i : Fin 3 => (pairCap29 targetI274_23 jx274A0747 lag274_07_07_00_0343M lag274_07_07_00_0343N).getD i.val 0) (pairD29 targetI274_23 jx274A0747 lag274_07_07_00_0343M lag274_07_07_00_0343N) (decVec50 3 (pairU29 targetI274_23 jx274A0747 lag274_07_07_00_0343M lag274_07_07_00_0343N)) (pairV29 targetI274_23 jx274A0747 lag274_07_07_00_0343M lag274_07_07_00_0343N) (pairZ29 targetI274_23 jx274R07_0747 jx274A0747 lag274_07_07_00_0343M lag274_07_07_00_0343N) at HX
+ rw [hc,hd,hu,hv,hz] at HX
+ rw [hw]
+ exact lag274_07_07_00_0343Norm X HX
+#print axioms jx274Pair07_07_00_0347
+end RHE.CP49

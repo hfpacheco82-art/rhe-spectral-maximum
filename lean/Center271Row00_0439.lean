@@ -1,0 +1,30 @@
+import CenterMultiData271_39
+import Center271Arms0039
+import Center271MapPair04_00_0045
+import Center271MapPair04_00_0145
+import Center271MapPair04_00_0245
+import Center271MapPair04_00_0445
+import Center271Pair00_04_00_0539
+import Center271Pair00_04_00_0639
+import Center271Pair00_04_00_0839
+import Center271MapPair04_00_0945
+import Center271Pair00_04_00_1039
+import Center271Pair00_04_00_1139
+import Center271MapPair04_00_1245
+import Center271Pair00_04_00_1339
+import Center271Pair00_04_00_1439
+import Center271Pair00_04_00_1539
+import Center271Pair00_04_00_1639
+import Center271Pair00_04_00_1739
+import Center271MapPair04_00_2045
+import Center271Pair00_04_00_2639
+namespace RHE.CP49
+open RHE.CP50
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem jx271Row00_0439 : histRowGeneral24 targetI271_23 jx271A0039 targetI271_L23 targetI271_R23 rejectCheck28 jx271R00_0439=true := by
+ apply histRow_literal28 _ _ _ _ _ _ jx271Ms00_0039 jx271Ns00_0439 (by exact jx271ArmL00_1639) (by exact jx271ArmR00_2139)
+ simp only [jx271Ms00_0039,jx271Ns00_0439,List.all_cons,List.all_nil,Bool.and_true,jx271Pair00_04_00_0039,jx271Pair00_04_00_0139,jx271Pair00_04_00_0239,jx271Pair00_04_00_0439,jx271Pair00_04_00_0539,jx271Pair00_04_00_0639,jx271Pair00_04_00_0839,jx271Pair00_04_00_0939,jx271Pair00_04_00_1039,jx271Pair00_04_00_1139,jx271Pair00_04_00_1239,jx271Pair00_04_00_1339,jx271Pair00_04_00_1439,jx271Pair00_04_00_1539,jx271Pair00_04_00_1639,jx271Pair00_04_00_1739,jx271Pair00_04_00_2039,jx271Pair00_04_00_2639]
+ all_goals decide
+#print axioms jx271Row00_0439
+end RHE.CP49

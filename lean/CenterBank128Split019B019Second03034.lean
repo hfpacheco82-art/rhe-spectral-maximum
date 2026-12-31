@@ -1,0 +1,10 @@
+import CenterBank128Split019Data34
+namespace RHE.CP49
+open RHE.CP50
+open scoped Matrix BigOperators
+open Matrix
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem hy128Second019_03034 : (((hy128BankRows33 hy128B01934).drop 30).take 3).all (hy128BankSecond33 hy128Ent019_33 hy128B01934)=true := by decide
+#print axioms hy128Second019_03034
+end RHE.CP49
