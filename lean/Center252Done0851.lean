@@ -1,0 +1,32 @@
+import Center252Envelope08_00051
+import Center252Envelope08_00151
+import Center252Envelope08_00251
+import Center252Envelope08_00351
+import Center252Envelope08_00451
+import Center252Envelope08_00551
+import Center252Envelope08_00651
+import Center252Envelope08_00751
+import Center252Envelope08_00851
+import Center252Envelope08_00951
+import CenterEnvelopeBatch06_00061
+import Center252Envelope08_01151
+import Center252Envelope08_01251
+import Center252Envelope08_01351
+import Center252Envelope08_01451
+import Center252Envelope08_01551
+import Center252Envelope08_01651
+import Center252Envelope08_01751
+import Center252Envelope08_01851
+import Center252Envelope08_01951
+namespace RHE.CP49
+open RHE.CP50
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem jx252Act0851 : jg252Rows27.filter (centerDPRow20 targetI252_23 jx252A0851 targetI252_L23 targetI252_R23)=jx252Rows0851 := by decide
+theorem jx252All0851 : jx252Rows0851.all (histRowGeneral24 targetI252_23 jx252A0851 targetI252_L23 targetI252_R23 rejectCheck28)=true := by
+ simp only [jx252Rows0851,List.all_append,Bool.and_true,jx252Grp08_00051Ok,jx252Grp08_00151Ok,jx252Grp08_00251Ok,jx252Grp08_00351Ok,jx252Grp08_00451Ok,jx252Grp08_00551Ok,jx252Grp08_00651Ok,jx252Grp08_00751Ok,jx252Grp08_00851Ok,jx252Grp08_00951Ok,jx252Grp08_01051Ok,jx252Grp08_01151Ok,jx252Grp08_01251Ok,jx252Grp08_01351Ok,jx252Grp08_01451Ok,jx252Grp08_01551Ok,jx252Grp08_01651Ok,jx252Grp08_01751Ok,jx252Grp08_01851Ok,jx252Grp08_01951Ok]
+theorem jx252Sound0851 : (centerHistByB22 targetI252_23 (jg252Rows27.filter (centerDPRow20 targetI252_23 jx252A0851 targetI252_L23 targetI252_R23)) targetI252_L23 targetI252_R23 [] [] jx252B0851).all rejectCheck28=true := by
+ rw [jx252Act0851]
+ exact histSplit_general24 targetI252_23 jx252B0851 jx252Rows0851 targetI252_L23 targetI252_R23 rejectCheck28 jx252All0851
+#print axioms jx252Sound0851
+end RHE.CP49

@@ -1,0 +1,37 @@
+import Center252Envelope00_00051
+import Center252Envelope00_00151
+import Center252Envelope00_00251
+import Center252Envelope00_00351
+import Center252Envelope00_00451
+import Center252Envelope00_00551
+import CenterEnvelopeBatch00_00061
+import Center252Envelope00_00751
+import Center252Envelope00_00951
+import Center252Envelope00_01051
+import Center252Envelope00_01151
+import Center252Envelope00_01351
+import Center252Envelope00_01451
+import Center252Envelope00_01551
+import Center252Envelope00_01651
+import Center252Envelope00_01751
+import Center252Envelope00_01851
+import Center252Envelope00_01951
+import Center252Envelope00_02051
+import Center252Envelope00_02151
+import Center252Envelope00_02251
+import Center252Envelope00_02351
+import Center252Envelope00_02451
+import Center252Envelope00_02551
+import Center252Envelope00_02651
+namespace RHE.CP49
+open RHE.CP50
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem jx252Act0051 : jg252Rows27.filter (centerDPRow20 targetI252_23 jx252A0051 targetI252_L23 targetI252_R23)=jx252Rows0051 := by decide
+theorem jx252All0051 : jx252Rows0051.all (histRowGeneral24 targetI252_23 jx252A0051 targetI252_L23 targetI252_R23 rejectCheck28)=true := by
+ simp only [jx252Rows0051,List.all_append,Bool.and_true,jx252Grp00_00051Ok,jx252Grp00_00151Ok,jx252Grp00_00251Ok,jx252Grp00_00351Ok,jx252Grp00_00451Ok,jx252Grp00_00551Ok,jx252Grp00_00651Ok,jx252Grp00_00751Ok,jx252Grp00_00851Ok,jx252Grp00_00951Ok,jx252Grp00_01051Ok,jx252Grp00_01151Ok,jx252Grp00_01251Ok,jx252Grp00_01351Ok,jx252Grp00_01451Ok,jx252Grp00_01551Ok,jx252Grp00_01651Ok,jx252Grp00_01751Ok,jx252Grp00_01851Ok,jx252Grp00_01951Ok,jx252Grp00_02051Ok,jx252Grp00_02151Ok,jx252Grp00_02251Ok,jx252Grp00_02351Ok,jx252Grp00_02451Ok,jx252Grp00_02551Ok,jx252Grp00_02651Ok]
+theorem jx252Sound0051 : (centerHistByB22 targetI252_23 (jg252Rows27.filter (centerDPRow20 targetI252_23 jx252A0051 targetI252_L23 targetI252_R23)) targetI252_L23 targetI252_R23 [] [] jx252B0051).all rejectCheck28=true := by
+ rw [jx252Act0051]
+ exact histSplit_general24 targetI252_23 jx252B0051 jx252Rows0051 targetI252_L23 targetI252_R23 rejectCheck28 jx252All0051
+#print axioms jx252Sound0051
+end RHE.CP49
