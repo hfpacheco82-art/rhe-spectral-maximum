@@ -1,0 +1,34 @@
+import Center242Orbit095Step00050
+import Center242Orbit095Step00850
+import Center242Orbit095Step01650
+import Center242Orbit095Step02450
+import Center242Orbit095Step03250
+import Center242Orbit095Step04050
+import Center242Orbit095Step04850
+import Center242Orbit095Step05650
+import Center242Orbit095Step06450
+import CenterCornerStep50
+import Center242Orbit095Check49
+namespace RHE.CP49
+open RHE.CP50
+open scoped Matrix BigOperators
+open Matrix
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem orb242_09549StepTail065 : (orb242_09549Cat.drop 65).all (cornerStep50 orb242_09549Cat 3 orb242_09549Lookup orb242_09549Pruned 2 [1, 2, 2, 1] [2, 2, 2, 2] [2, 4, 1, 1, 2] (-27) [])=true := by decide
+theorem orb242_09549StepTail064 : (orb242_09549Cat.drop 64).all (cornerStep50 orb242_09549Cat 3 orb242_09549Lookup orb242_09549Pruned 2 [1, 2, 2, 1] [2, 2, 2, 2] [2, 4, 1, 1, 2] (-27) [])=true := allTailStep23 _ _ 64 1 orb242_09549Step064 orb242_09549StepTail065
+theorem orb242_09549StepTail056 : (orb242_09549Cat.drop 56).all (cornerStep50 orb242_09549Cat 3 orb242_09549Lookup orb242_09549Pruned 2 [1, 2, 2, 1] [2, 2, 2, 2] [2, 4, 1, 1, 2] (-27) [])=true := allTailStep23 _ _ 56 8 orb242_09549Step056 orb242_09549StepTail064
+theorem orb242_09549StepTail048 : (orb242_09549Cat.drop 48).all (cornerStep50 orb242_09549Cat 3 orb242_09549Lookup orb242_09549Pruned 2 [1, 2, 2, 1] [2, 2, 2, 2] [2, 4, 1, 1, 2] (-27) [])=true := allTailStep23 _ _ 48 8 orb242_09549Step048 orb242_09549StepTail056
+theorem orb242_09549StepTail040 : (orb242_09549Cat.drop 40).all (cornerStep50 orb242_09549Cat 3 orb242_09549Lookup orb242_09549Pruned 2 [1, 2, 2, 1] [2, 2, 2, 2] [2, 4, 1, 1, 2] (-27) [])=true := allTailStep23 _ _ 40 8 orb242_09549Step040 orb242_09549StepTail048
+theorem orb242_09549StepTail032 : (orb242_09549Cat.drop 32).all (cornerStep50 orb242_09549Cat 3 orb242_09549Lookup orb242_09549Pruned 2 [1, 2, 2, 1] [2, 2, 2, 2] [2, 4, 1, 1, 2] (-27) [])=true := allTailStep23 _ _ 32 8 orb242_09549Step032 orb242_09549StepTail040
+theorem orb242_09549StepTail024 : (orb242_09549Cat.drop 24).all (cornerStep50 orb242_09549Cat 3 orb242_09549Lookup orb242_09549Pruned 2 [1, 2, 2, 1] [2, 2, 2, 2] [2, 4, 1, 1, 2] (-27) [])=true := allTailStep23 _ _ 24 8 orb242_09549Step024 orb242_09549StepTail032
+theorem orb242_09549StepTail016 : (orb242_09549Cat.drop 16).all (cornerStep50 orb242_09549Cat 3 orb242_09549Lookup orb242_09549Pruned 2 [1, 2, 2, 1] [2, 2, 2, 2] [2, 4, 1, 1, 2] (-27) [])=true := allTailStep23 _ _ 16 8 orb242_09549Step016 orb242_09549StepTail024
+theorem orb242_09549StepTail008 : (orb242_09549Cat.drop 8).all (cornerStep50 orb242_09549Cat 3 orb242_09549Lookup orb242_09549Pruned 2 [1, 2, 2, 1] [2, 2, 2, 2] [2, 4, 1, 1, 2] (-27) [])=true := allTailStep23 _ _ 8 8 orb242_09549Step008 orb242_09549StepTail016
+theorem orb242_09549StepTail000 : (orb242_09549Cat.drop 0).all (cornerStep50 orb242_09549Cat 3 orb242_09549Lookup orb242_09549Pruned 2 [1, 2, 2, 1] [2, 2, 2, 2] [2, 4, 1, 1, 2] (-27) [])=true := allTailStep23 _ _ 0 8 orb242_09549Step000 orb242_09549StepTail008
+theorem orb242_09549Coverage : fastCornerIndex30 orb242_09549Cat 3 orb242_09549Lookup orb242_09549Pruned [2, 1, 2, 2, 1] [2, 2, 2, 2] [2, 4, 1, 1, 2] (-27) []=true := cornerStep_sound50 _ _ _ _ _ _ _ _ _ _ (allTailZero23 _ _ orb242_09549StepTail000)
+theorem orb242_09549Matrix : ∀ X : Matrix (Fin 5) (Fin 4) ℤ, matrixCornerOK32 X (fun i : Fin 5 => ([2, 1, 2, 2, 1] : List ℕ).getD i.val 0) (fun i : Fin 4 => ([2, 2, 2, 2] : List ℕ).getD i.val 0) (fun i : Fin 5 => ([2, 4, 1, 1, 2] : List ℤ).getD i.val 0) (fun i : Fin 4 => ([3, 2, 1, 1] : List ℤ).getD i.val 0) (-27) → orb242_09549Lookup (encMat50 X)=true := by
+ intro X HX
+ apply matrixCoverage_pruned49 (fun i : Fin 5 => ([2, 1, 2, 2, 1] : List ℕ).getD i.val 0) (fun i : Fin 4 => ([2, 2, 2, 2] : List ℕ).getD i.val 0) (fun i : Fin 5 => ([2, 4, 1, 1, 2] : List ℤ).getD i.val 0) (fun i : Fin 4 => ([3, 2, 1, 1] : List ℤ).getD i.val 0) (-27) orb242_09549Lookup orb242_09549Cat 3 orb242_09549Pruned orb242_09549PruneOk (by decide) (by decide) (by decide) ?_ X HX
+ exact orb242_09549Coverage
+#print axioms orb242_09549Matrix
+end RHE.CP49
