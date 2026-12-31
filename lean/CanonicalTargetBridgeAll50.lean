@@ -1,0 +1,10 @@
+import CanonicalTargetBridgeCover50
+import Model1TreeRecordCover50
+import Model3TreeRecordCover50
+namespace RHE.CP49
+open RHE.CP50
+set_option maxHeartbeats 0
+theorem canonical_target_bridge_all50 : CanonicalBridgeTargetCovered50 :=
+  canonical_target_bridge_cover_conditional50 model1_record_cover50 model3_record_cover50
+#print axioms canonical_target_bridge_all50
+end RHE.CP49

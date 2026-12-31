@@ -1,0 +1,43 @@
+import Center236Row00_0046
+import Center236Row00_0146
+import Center236Row00_0246
+import Center236Row00_0346
+import Center236Row00_0446
+import Center236Row00_0546
+import Center236Row00_0646
+import Center236Row00_0746
+import Center236Row00_0846
+import Center236Row00_0946
+import Center236Row00_1046
+import Center236Row00_1146
+import Center236Row00_1246
+import Center236Row00_1346
+import Center236Row00_1446
+import Center236Row00_1546
+import Center236Row00_1646
+import Center236Row00_1746
+import Center236Row00_1846
+import Center236Row00_1946
+import Center236Row00_2046
+import Center236Row00_2146
+import Center236Row00_2246
+import Center236Row00_2346
+import Center236Row00_2446
+import Center236Row00_2546
+import Center236Row00_2646
+import Center236Row00_2746
+import Center236Row00_2846
+import Center236Row00_2946
+import Center236Row00_3046
+namespace RHE.CP49
+open RHE.CP50
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem jx236Act0046 : mg236Rows25.filter (centerDPRow20 targetI236_23 jx236A0046 targetI236_L23 targetI236_R23)=jx236Rows0046 := by decide
+theorem jx236All0046 : jx236Rows0046.all (histRowGeneral24 targetI236_23 jx236A0046 targetI236_L23 targetI236_R23 rejectCheck28)=true := by
+ simp only [jx236Rows0046,List.all_cons,List.all_nil,Bool.and_true,jx236Row00_0046,jx236Row00_0146,jx236Row00_0246,jx236Row00_0346,jx236Row00_0446,jx236Row00_0546,jx236Row00_0646,jx236Row00_0746,jx236Row00_0846,jx236Row00_0946,jx236Row00_1046,jx236Row00_1146,jx236Row00_1246,jx236Row00_1346,jx236Row00_1446,jx236Row00_1546,jx236Row00_1646,jx236Row00_1746,jx236Row00_1846,jx236Row00_1946,jx236Row00_2046,jx236Row00_2146,jx236Row00_2246,jx236Row00_2346,jx236Row00_2446,jx236Row00_2546,jx236Row00_2646,jx236Row00_2746,jx236Row00_2846,jx236Row00_2946,jx236Row00_3046]
+theorem jx236Sound0046 : (centerHistByB22 targetI236_23 (mg236Rows25.filter (centerDPRow20 targetI236_23 jx236A0046 targetI236_L23 targetI236_R23)) targetI236_L23 targetI236_R23 [] [] jx236B0046).all rejectCheck28=true := by
+ rw [jx236Act0046]
+ exact histSplit_general24 targetI236_23 jx236B0046 jx236Rows0046 targetI236_L23 targetI236_R23 rejectCheck28 jx236All0046
+#print axioms jx236Sound0046
+end RHE.CP49
