@@ -1,0 +1,12 @@
+import TreeQuotientCodeRep89062Base73
+import TreeLocalParts73
+namespace RHE.CP49.PackedLocal23
+open RHE.CP49 RHE.CP50 RHEStructure
+open scoped Matrix BigOperators
+open Matrix
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+set_option exponentiation.threshold 2048
+theorem litBranch73 : treeLocalBranchPart73 (literalNodes69 23) data58 sp59 litPivot73=true := by decide
+#print axioms litBranch73
+end RHE.CP49.PackedLocal23
