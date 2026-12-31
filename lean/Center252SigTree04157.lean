@@ -1,0 +1,9 @@
+import CenterSigTree57
+import CenterJointGroup252Data48
+namespace RHE.CP49
+open RHE.CP50
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+def jg252SigTree04157 : CheckedTree57 (EnergySignature57×List ResidualRowGroup25) := (.node 7305139 (⟨[0, 0, 1, 0],[1, 0, 0, 0],51,39⟩,[]) (.node 7304747 (⟨[0, 0, 1, 0],[1, 0, 0, 0],47,47⟩,[]) (.node 7304739 (⟨[0, 0, 1, 0],[1, 0, 0, 0],47,39⟩,[]) (.node 7304735 (⟨[0, 0, 1, 0],[1, 0, 0, 0],47,35⟩,[]) .empty .empty) .empty) (.node 7305135 (⟨[0, 0, 1, 0],[1, 0, 0, 0],51,35⟩,[]) (.node 7304751 (⟨[0, 0, 1, 0],[1, 0, 0, 0],47,51⟩,[⟨24,26,[128, 132, 136, 140, 144, 148]⟩]) .empty .empty) .empty)) (.node 7323535 (⟨[0, 0, 1, 0],[0, 1, 0, 0],35,35⟩,[]) (.node 7305151 (⟨[0, 0, 1, 0],[1, 0, 0, 0],51,51⟩,[⟨26,26,[100, 104, 108, 112, 116, 120, 124, 128, 132, 136, 140, 144, 148, 152, 156]⟩]) (.node 7305147 (⟨[0, 0, 1, 0],[1, 0, 0, 0],51,47⟩,[]) .empty .empty) .empty) (.node 7323547 (⟨[0, 0, 1, 0],[0, 1, 0, 0],35,47⟩,[]) (.node 7323539 (⟨[0, 0, 1, 0],[0, 1, 0, 0],35,39⟩,[]) .empty .empty) .empty)))
+theorem jg252SigTree04157OK : jg252SigTree04157.all (sigEntryCheck57 targetI252_L23.toArray targetI252_R23.toArray jg252Groups27)=true := by decide
+end RHE.CP49

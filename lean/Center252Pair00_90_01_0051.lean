@@ -1,0 +1,42 @@
+import Center252Pair00_90_01_0351
+import CenterPairNormTransport37
+namespace RHE.CP49
+open RHE.CP50
+open scoped Matrix BigOperators
+open Matrix
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+def lag252_00_90_01_0051M : List (List ℤ) := [[0, 0, 1, 0], [0, 1, 0, 1], [0, 1, 1, 0], [1, 0, 0, 0], [1, 0, 0, 0]]
+def lag252_00_90_01_0051N : List (List ℤ) := [[0, 0, 1, 1], [0, 1, 0, 0], [0, 1, 1, 0], [1, 0, 0, 0], [1, 0, 0, 0]]
+def lag252_00_90_01_0051W : List (List ℤ) := [[1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 1, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0], [0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 1], [0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 1, 0, 0], [0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0], [0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0]]
+def lag252_00_90_01_0051E : Fin 16 ≃ Fin 16 := ⟨(fun i : Fin 16 => ([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 14, 15, 12, 13] : List (Fin 16)).getD i.val 0), (fun i : Fin 16 => ([0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 14, 15, 12, 13] : List (Fin 16)).getD i.val 0), by decide, by decide⟩
+def lag252_00_90_01_0051F : Fin 16 ≃ Fin 16 := ⟨(fun i : Fin 16 => ([0, 1, 2, 3, 4, 5, 6, 8, 7, 9, 10, 11, 12, 13, 14, 15] : List (Fin 16)).getD i.val 0), (fun i : Fin 16 => ([0, 1, 2, 3, 4, 5, 6, 8, 7, 9, 10, 11, 12, 13, 14, 15] : List (Fin 16)).getD i.val 0), by decide, by decide⟩
+def lag252_00_90_01_0051ER : Fin 5 ≃ Fin 5 := ⟨(fun i : Fin 5 => ([0, 3, 4, 1, 2] : List (Fin 5)).getD i.val 0), (fun i : Fin 5 => ([0, 3, 4, 1, 2] : List (Fin 5)).getD i.val 0), by decide, by decide⟩
+def lag252_00_90_01_0051FR : Fin 5 ≃ Fin 5 := ⟨(fun i : Fin 5 => ([0, 1, 2, 3, 4] : List (Fin 5)).getD i.val 0), (fun i : Fin 5 => ([0, 1, 2, 3, 4] : List (Fin 5)).getD i.val 0), by decide, by decide⟩
+def lag252_00_90_01_0051P : CornerPerm35 11 11 5 5 := ⟨lag252_00_90_01_0051E,lag252_00_90_01_0051F,lag252_00_90_01_0051ER,lag252_00_90_01_0051FR,by decide,by decide,by decide,by decide⟩
+theorem lag252_00_90_01_0051Norm (E : Matrix (Fin 5) (Fin 5) ℤ) (HE : matrixCornerOK32 E (fun i : Fin 5 => ([1, 2, 1, 2, 2] : List ℕ).getD i.val 0) (fun i : Fin 5 => ([2, 1, 1, 2, 2] : List ℕ).getD i.val 0) (fun i : Fin 5 => ([4, 1, 2, 1, 1] : List ℤ).getD i.val 0) (fun i : Fin 5 => ([1, 4, 2, 1, 1] : List ℤ).getD i.val 0) (-26)) :
+ ∃ x, normMat35 (cornerFillMat19 (r:=11) (c:=11) (decMat50 16 16 lag252_00_90_01_0051W) E) x := by
+ apply cornerNorm_transport37 (decMat50 16 16 lag252_00_90_01_0051W) (decMat50 16 16 lag252_00_90_01_0351W) lag252_00_90_01_0051P (orbitPermMatrix37 _ _ _ (by decide)) (fun i : Fin 5 => ([1, 2, 1, 2, 2] : List ℕ).getD i.val 0) (fun i : Fin 5 => ([2, 1, 1, 2, 2] : List ℕ).getD i.val 0) (fun i : Fin 5 => ([4, 1, 2, 1, 1] : List ℤ).getD i.val 0) (fun i : Fin 5 => ([1, 4, 2, 1, 1] : List ℤ).getD i.val 0) (-26) ?_ E HE
+ intro X HX
+ have h0 : (fun i : Fin 5 => ([1, 2, 1, 2, 2] : List ℕ).getD i.val 0) ∘ lag252_00_90_01_0051P.er = (fun i : Fin 5 => ([1, 2, 2, 2, 1] : List ℕ).getD i.val 0) := by funext i; fin_cases i <;> decide
+ have h1 : (fun i : Fin 5 => ([2, 1, 1, 2, 2] : List ℕ).getD i.val 0) ∘ lag252_00_90_01_0051P.fr = (fun i : Fin 5 => ([2, 1, 1, 2, 2] : List ℕ).getD i.val 0) := by funext i; fin_cases i <;> decide
+ have h2 : (fun i : Fin 5 => ([4, 1, 2, 1, 1] : List ℤ).getD i.val 0) ∘ lag252_00_90_01_0051P.er = (fun i : Fin 5 => ([4, 1, 1, 1, 2] : List ℤ).getD i.val 0) := by funext i; fin_cases i <;> decide
+ have h3 : (fun i : Fin 5 => ([1, 4, 2, 1, 1] : List ℤ).getD i.val 0) ∘ lag252_00_90_01_0051P.fr = (fun i : Fin 5 => ([1, 4, 2, 1, 1] : List ℤ).getD i.val 0) := by funext i; fin_cases i <;> decide
+ rw [h0,h1,h2,h3] at HX
+ exact lag252_00_90_01_0351Norm X HX
+theorem jx252Pair00_90_01_0051 : histPairGeneral24 targetI252_23 jx252A0051 jx252R00_9051 [[0, 0, 1, 0], [0, 1, 0, 1], [0, 1, 1, 0], [1, 0, 0, 0], [1, 0, 0, 0]] [[0, 0, 1, 1], [0, 1, 0, 0], [0, 1, 1, 0], [1, 0, 0, 0], [1, 0, 0, 0]] rejectCheck28=true := by
+ change histPairGeneral24 targetI252_23 jx252A0051 jx252R00_9051 lag252_00_90_01_0051M lag252_00_90_01_0051N rejectCheck28=true
+ apply pairCoverNorm37 targetI252_23 jx252R00_9051 jx252A0051 lag252_00_90_01_0051M lag252_00_90_01_0051N (by decide) (by decide) (by decide) (by decide)
+ intro X HX
+ have hc : (fun i : Fin 5 => (pairCap29 targetI252_23 jx252A0051 lag252_00_90_01_0051M lag252_00_90_01_0051N).getD i.val 0) = (fun i : Fin 5 => ([1, 2, 1, 2, 2] : List ℕ).getD i.val 0) := by funext i; fin_cases i <;> decide
+ have hd : pairD29 targetI252_23 jx252A0051 lag252_00_90_01_0051M lag252_00_90_01_0051N = (fun i : Fin 5 => ([2, 1, 1, 2, 2] : List ℕ).getD i.val 0) := by funext i; fin_cases i <;> decide
+ have hu : decVec50 5 (pairU29 targetI252_23 jx252A0051 lag252_00_90_01_0051M lag252_00_90_01_0051N) = (fun i : Fin 5 => ([4, 1, 2, 1, 1] : List ℤ).getD i.val 0) := by funext i; fin_cases i <;> decide
+ have hv : pairV29 targetI252_23 jx252A0051 lag252_00_90_01_0051M lag252_00_90_01_0051N = (fun i : Fin 5 => ([1, 4, 2, 1, 1] : List ℤ).getD i.val 0) := by funext i; fin_cases i <;> decide
+ have hz : pairZ29 targetI252_23 jx252R00_9051 jx252A0051 lag252_00_90_01_0051M lag252_00_90_01_0051N = (-26) := by decide
+ have hw : pairW29 targetI252_23 jx252A0051 lag252_00_90_01_0051M lag252_00_90_01_0051N=lag252_00_90_01_0051W := by decide
+ change matrixCornerOK32 X (fun i : Fin 5 => (pairCap29 targetI252_23 jx252A0051 lag252_00_90_01_0051M lag252_00_90_01_0051N).getD i.val 0) (pairD29 targetI252_23 jx252A0051 lag252_00_90_01_0051M lag252_00_90_01_0051N) (decVec50 5 (pairU29 targetI252_23 jx252A0051 lag252_00_90_01_0051M lag252_00_90_01_0051N)) (pairV29 targetI252_23 jx252A0051 lag252_00_90_01_0051M lag252_00_90_01_0051N) (pairZ29 targetI252_23 jx252R00_9051 jx252A0051 lag252_00_90_01_0051M lag252_00_90_01_0051N) at HX
+ rw [hc,hd,hu,hv,hz] at HX
+ rw [hw]
+ exact lag252_00_90_01_0051Norm X HX
+#print axioms jx252Pair00_90_01_0051
+end RHE.CP49

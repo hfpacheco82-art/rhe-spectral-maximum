@@ -1,0 +1,22 @@
+import Center252Data0051
+import Center252ArmL00_2751
+import Center252ArmR00_2551
+import Center252Pair00_50_00_1151
+import Center252Pair00_50_01_1151
+import Center252Pair00_50_02_1151
+import Center252Pair00_50_03_1151
+import Center252Pair00_50_04_1151
+import Center252Pair00_50_05_1151
+import Center252Pair00_50_06_1151
+import Center252Pair00_50_07_1151
+import Center252Pair00_50_08_1151
+namespace RHE.CP49
+open RHE.CP50
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem jx252Row00_5051 : histRowGeneral24 targetI252_23 jx252A0051 targetI252_L23 targetI252_R23 rejectCheck28 jx252R00_5051=true := by
+ apply histRow_literal28 _ _ _ _ _ _ jx252ArmDataL00_2751 jx252ArmDataR00_2551 (by exact jx252ArmL00_2751) (by exact jx252ArmR00_2551)
+ simp only [jx252ArmDataL00_2751,jx252ArmDataR00_2551,List.all_cons,List.all_nil,Bool.and_true,jx252Pair00_50_00_1151,jx252Pair00_50_01_1151,jx252Pair00_50_02_1151,jx252Pair00_50_03_1151,jx252Pair00_50_04_1151,jx252Pair00_50_05_1151,jx252Pair00_50_06_1151,jx252Pair00_50_07_1151,jx252Pair00_50_08_1151]
+ all_goals decide
+#print axioms jx252Row00_5051
+end RHE.CP49
