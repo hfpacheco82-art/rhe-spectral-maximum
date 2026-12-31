@@ -1,0 +1,8 @@
+{
+  "lean": "4.19.0",
+  "lean_commit": "6caaee842e94",
+  "mathlib_commit": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "theorem": "RHE.CP49.rank_one_maximum_closed344",
+  "article_doi": "10.5281/zenodo.25813774",
+  "modules": 15286
+}

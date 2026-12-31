@@ -1,0 +1,12 @@
+# Lean build artifacts — sources and certificates are what get published
+.lake/
+*.olean
+*.ilean
+*.trace
+*.hash
+lake-packages/
+
+# Editor / OS noise
+.DS_Store
+*~
+*.swp
