@@ -1,0 +1,12 @@
+import Center262Orbit029Powers51
+import CenterOrbitPowerCode51
+import Center262Orbit029Perm49
+import Center262Orbit029Codes50
+import CenterSplitTail23
+namespace RHE.CP49
+open RHE.CP50
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem orb262_02949PowerTab1040Part065 : ([(1296922846,509,1),(1296959800,499,1),(1296961321,510,1),(1296972760,498,1),(1296974443,512,0),(1297866763,483,0),(1297867486,485,0),(1297983160,494,1),(1297985566,503,0),(1298022520,497,1),(1298024203,513,0),(1298397961,480,1),(1298397963,482,0),(1298398123,484,0),(1298398684,488,1),(1298398846,486,0),(1298516764,506,1),(1298516926,504,0),(1298555401,511,1),(1298555563,514,0)] : List (ℕ×ℕ×ℕ)).all (keyEntryPowerCheck51 orb262_02949Codes orb262_02949Powers)=true := by decide
+#print axioms orb262_02949PowerTab1040Part065
+end RHE.CP49

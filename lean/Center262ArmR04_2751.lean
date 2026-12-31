@@ -1,0 +1,8 @@
+import Center262Data0451
+namespace RHE.CP49
+open RHE.CP50
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem jx262ArmR04_2751 : histRightArms24 targetI262_23 jx262A0451 targetI262_R23 jx262R04_4551=jx262ArmDataR04_2751 := by decide
+#print axioms jx262ArmR04_2751
+end RHE.CP49

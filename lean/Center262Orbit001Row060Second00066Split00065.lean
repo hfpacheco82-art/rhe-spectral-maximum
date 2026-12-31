@@ -1,0 +1,21 @@
+import Center262Orbit001Row000SecondAll66
+namespace RHE.CP49
+open RHE.CP50
+open scoped Matrix BigOperators
+open Matrix
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem orb262_001Row06066Part000Part00065 : ((orb262_00149Cat.drop 0).take 1).all (cornerCodeStep50 orb262_00149Cat 3 (fun k=>(orb262_00149Tree.find k).isSome) orb262_00149Pruned 2 [2, 2, 2, 1] [1, 1, 2, 2] [1, 1, 1, 1, 2] (-10) 4)=true := by
+ let r : CornerRow27 := ⟨[0, 0, 0, 0],[0, 0, 0, 0],0,0⟩
+ have H : ((orb262_00149Cat.drop 0).take 1) = [r] := by decide
+ rw [H]
+ simp only [List.all_cons,List.all_nil,Bool.and_true]
+ apply cornerCodeStep_next51
+ have hd : List.zipWith (·-·) [1, 1, 2, 2] r.used = [1, 1, 2, 2] := by decide
+ have hu : ([1, 1, 1, 1, 2]:List ℤ).tail = [1, 1, 1, 2] := by decide
+ have hz : (-10:ℤ) - ([1, 1, 1, 1, 2]:List ℤ).headD 0*r.dot = -10 := by decide
+ have hk : appendCornerCode50 4 r.cells = 364 := by decide
+ rw [hd,hu,hz,hk]
+ exact orb262_001Row00066Next
+#print axioms orb262_001Row06066Part000Part00065
+end RHE.CP49

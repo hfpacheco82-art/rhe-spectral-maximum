@@ -1,0 +1,11 @@
+import Center262Orbit027KeyTree50
+import Center262Orbit027Check49
+import CenterCornerCode50
+namespace RHE.CP49
+open RHE.CP50
+open scoped Matrix BigOperators
+open Matrix
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem orb262_02749TreeStep036 : ((orb262_02749Cat.drop 36).take 4).all (cornerCodeStep50 orb262_02749Cat 3 (fun k=>(orb262_02749Tree.find k).isSome) orb262_02749Pruned 2 [1, 1, 2, 2] [2, 2, 2, 2] [3, 2, 2, 1, 1] (-23) 0)=true := by decide
+end RHE.CP49

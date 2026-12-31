@@ -1,0 +1,43 @@
+import Center262Envelope00_00051
+import Center262Envelope00_00151
+import Center262Envelope00_00251
+import Center262Envelope00_00351
+import Center262Envelope00_00451
+import CenterEnvelopeBatch05_00061
+import Center262Envelope00_00651
+import Center262Envelope00_00751
+import Center262Envelope00_00851
+import Center262Envelope00_00951
+import Center262Envelope00_01051
+import CenterEnvelopeBatch01_00161
+import Center262Envelope00_01251
+import Center262Envelope00_01451
+import Center262Envelope00_01551
+import Center262Envelope00_01651
+import Center262Envelope00_01851
+import Center262Envelope00_02051
+import CenterEnvelopeBatch01_00261
+import Center262Envelope00_02251
+import Center262Envelope00_02351
+import Center262Envelope00_02451
+import Center262Envelope00_02651
+import Center262Envelope00_02851
+import Center262Envelope00_02951
+import Center262Envelope00_03051
+import Center262Envelope00_03151
+import Center262Envelope00_03251
+import Center262Envelope00_03351
+import Center262Envelope00_03451
+import Center262Envelope00_03551
+namespace RHE.CP49
+open RHE.CP50
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem jx262Act0051 : jg262Rows27.filter (centerDPRow20 targetI262_23 jx262A0051 targetI262_L23 targetI262_R23)=jx262Rows0051 := by decide
+theorem jx262All0051 : jx262Rows0051.all (histRowGeneral24 targetI262_23 jx262A0051 targetI262_L23 targetI262_R23 rejectCheck28)=true := by
+ simp only [jx262Rows0051,List.all_append,Bool.and_true,jx262Grp00_00051Ok,jx262Grp00_00151Ok,jx262Grp00_00251Ok,jx262Grp00_00351Ok,jx262Grp00_00451Ok,jx262Grp00_00551Ok,jx262Grp00_00651Ok,jx262Grp00_00751Ok,jx262Grp00_00851Ok,jx262Grp00_00951Ok,jx262Grp00_01051Ok,jx262Grp00_01151Ok,jx262Grp00_01251Ok,jx262Grp00_01351Ok,jx262Grp00_01451Ok,jx262Grp00_01551Ok,jx262Grp00_01651Ok,jx262Grp00_01751Ok,jx262Grp00_01851Ok,jx262Grp00_01951Ok,jx262Grp00_02051Ok,jx262Grp00_02151Ok,jx262Grp00_02251Ok,jx262Grp00_02351Ok,jx262Grp00_02451Ok,jx262Grp00_02551Ok,jx262Grp00_02651Ok,jx262Grp00_02751Ok,jx262Grp00_02851Ok,jx262Grp00_02951Ok,jx262Grp00_03051Ok,jx262Grp00_03151Ok,jx262Grp00_03251Ok,jx262Grp00_03351Ok,jx262Grp00_03451Ok,jx262Grp00_03551Ok]
+theorem jx262Sound0051 : (centerHistByB22 targetI262_23 (jg262Rows27.filter (centerDPRow20 targetI262_23 jx262A0051 targetI262_L23 targetI262_R23)) targetI262_L23 targetI262_R23 [] [] jx262B0051).all rejectCheck28=true := by
+ rw [jx262Act0051]
+ exact histSplit_general24 targetI262_23 jx262B0051 jx262Rows0051 targetI262_L23 targetI262_R23 rejectCheck28 jx262All0051
+#print axioms jx262Sound0051
+end RHE.CP49

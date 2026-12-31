@@ -1,0 +1,15 @@
+import Center262Orbit009Powers51
+import CenterOrbitPowerCode51
+import Center262Orbit009Perm49
+import Center262Orbit009Codes50
+import CenterSplitTail23
+namespace RHE.CP49
+open RHE.CP50
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem orb262_00949PowerTab0080 : ((orb262_00949Index.toList.drop 80).take 28).all (keyEntryCheck50 orb262_00949Reps orb262_00949Perms)=true := by
+ change ([(15645298000,11,3),(15645336880,11,7),(15645356320,10,7),(15645809920,14,2),(15645822880,14,1),(15645829360,16,1),(15645861760,16,5),(15645868240,14,5),(15645881200,14,6),(15646872640,12,1),(15646930960,12,5),(15647404000,17,1),(15647455840,17,5),(15684126160,4,2),(15684145600,4,6),(15685188880,4,3),(15685195360,4,7),(15685720240,8,2),(15688325200,13,2),(15688338160,13,3),(15688344640,15,2),(15688377040,15,6),(15688383520,13,7),(15688396480,13,6),(15688869520,17,2),(15688908400,17,6),(15689919280,17,3),(15689971120,17,7)] : List (ℕ×ℕ×ℕ)).all (keyEntryCheck50 orb262_00949Reps orb262_00949Perms)=true
+ apply keyEntryPowerAll_sound51 _ orb262_00949Codes _ orb262_00949Powers orb262_00949CodeMap orb262_00949PowerMap
+ decide
+#print axioms orb262_00949PowerTab0080
+end RHE.CP49

@@ -1,0 +1,50 @@
+import Center262Orbit034TreeStep00050
+import Center262Orbit034TreeStep00450
+import Center262Orbit034TreeStep00850
+import Center262Orbit034TreeStep01250
+import Center262Orbit034TreeStep01650
+import Center262Orbit034TreeStep02050
+import Center262Orbit034TreeStep02450
+import Center262Orbit034TreeStep02850
+import Center262Orbit034TreeStep03250
+import Center262Orbit034TreeStep03650
+import Center262Orbit034TreeStep04050
+import Center262Orbit034TreeStep04450
+import Center262Orbit034TreeStep04850
+import Center262Orbit034TreeStep05250
+import Center262Orbit034TreeStep05650
+import Center262Orbit034TreeStep06050
+import Center262Orbit034TreeStep06450
+import Center262Orbit034KeyTree50
+import Center262Orbit034Check49
+import CenterCornerCode50
+namespace RHE.CP49
+open RHE.CP50
+open scoped Matrix BigOperators
+open Matrix
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem orb262_03449TreeTail065 : (orb262_03449Cat.drop 65).all (cornerCodeStep50 orb262_03449Cat 3 (fun k=>(orb262_03449Tree.find k).isSome) orb262_03449Pruned 2 [2, 2, 1, 1] [2, 2, 2, 2] [3, 1, 1, 2, 2] (-24) 0)=true := by decide
+theorem orb262_03449TreeTail064 : (orb262_03449Cat.drop 64).all (cornerCodeStep50 orb262_03449Cat 3 (fun k=>(orb262_03449Tree.find k).isSome) orb262_03449Pruned 2 [2, 2, 1, 1] [2, 2, 2, 2] [3, 1, 1, 2, 2] (-24) 0)=true := allTailStep23 _ _ 64 1 orb262_03449TreeStep064 orb262_03449TreeTail065
+theorem orb262_03449TreeTail060 : (orb262_03449Cat.drop 60).all (cornerCodeStep50 orb262_03449Cat 3 (fun k=>(orb262_03449Tree.find k).isSome) orb262_03449Pruned 2 [2, 2, 1, 1] [2, 2, 2, 2] [3, 1, 1, 2, 2] (-24) 0)=true := allTailStep23 _ _ 60 4 orb262_03449TreeStep060 orb262_03449TreeTail064
+theorem orb262_03449TreeTail056 : (orb262_03449Cat.drop 56).all (cornerCodeStep50 orb262_03449Cat 3 (fun k=>(orb262_03449Tree.find k).isSome) orb262_03449Pruned 2 [2, 2, 1, 1] [2, 2, 2, 2] [3, 1, 1, 2, 2] (-24) 0)=true := allTailStep23 _ _ 56 4 orb262_03449TreeStep056 orb262_03449TreeTail060
+theorem orb262_03449TreeTail052 : (orb262_03449Cat.drop 52).all (cornerCodeStep50 orb262_03449Cat 3 (fun k=>(orb262_03449Tree.find k).isSome) orb262_03449Pruned 2 [2, 2, 1, 1] [2, 2, 2, 2] [3, 1, 1, 2, 2] (-24) 0)=true := allTailStep23 _ _ 52 4 orb262_03449TreeStep052 orb262_03449TreeTail056
+theorem orb262_03449TreeTail048 : (orb262_03449Cat.drop 48).all (cornerCodeStep50 orb262_03449Cat 3 (fun k=>(orb262_03449Tree.find k).isSome) orb262_03449Pruned 2 [2, 2, 1, 1] [2, 2, 2, 2] [3, 1, 1, 2, 2] (-24) 0)=true := allTailStep23 _ _ 48 4 orb262_03449TreeStep048 orb262_03449TreeTail052
+theorem orb262_03449TreeTail044 : (orb262_03449Cat.drop 44).all (cornerCodeStep50 orb262_03449Cat 3 (fun k=>(orb262_03449Tree.find k).isSome) orb262_03449Pruned 2 [2, 2, 1, 1] [2, 2, 2, 2] [3, 1, 1, 2, 2] (-24) 0)=true := allTailStep23 _ _ 44 4 orb262_03449TreeStep044 orb262_03449TreeTail048
+theorem orb262_03449TreeTail040 : (orb262_03449Cat.drop 40).all (cornerCodeStep50 orb262_03449Cat 3 (fun k=>(orb262_03449Tree.find k).isSome) orb262_03449Pruned 2 [2, 2, 1, 1] [2, 2, 2, 2] [3, 1, 1, 2, 2] (-24) 0)=true := allTailStep23 _ _ 40 4 orb262_03449TreeStep040 orb262_03449TreeTail044
+theorem orb262_03449TreeTail036 : (orb262_03449Cat.drop 36).all (cornerCodeStep50 orb262_03449Cat 3 (fun k=>(orb262_03449Tree.find k).isSome) orb262_03449Pruned 2 [2, 2, 1, 1] [2, 2, 2, 2] [3, 1, 1, 2, 2] (-24) 0)=true := allTailStep23 _ _ 36 4 orb262_03449TreeStep036 orb262_03449TreeTail040
+theorem orb262_03449TreeTail032 : (orb262_03449Cat.drop 32).all (cornerCodeStep50 orb262_03449Cat 3 (fun k=>(orb262_03449Tree.find k).isSome) orb262_03449Pruned 2 [2, 2, 1, 1] [2, 2, 2, 2] [3, 1, 1, 2, 2] (-24) 0)=true := allTailStep23 _ _ 32 4 orb262_03449TreeStep032 orb262_03449TreeTail036
+theorem orb262_03449TreeTail028 : (orb262_03449Cat.drop 28).all (cornerCodeStep50 orb262_03449Cat 3 (fun k=>(orb262_03449Tree.find k).isSome) orb262_03449Pruned 2 [2, 2, 1, 1] [2, 2, 2, 2] [3, 1, 1, 2, 2] (-24) 0)=true := allTailStep23 _ _ 28 4 orb262_03449TreeStep028 orb262_03449TreeTail032
+theorem orb262_03449TreeTail024 : (orb262_03449Cat.drop 24).all (cornerCodeStep50 orb262_03449Cat 3 (fun k=>(orb262_03449Tree.find k).isSome) orb262_03449Pruned 2 [2, 2, 1, 1] [2, 2, 2, 2] [3, 1, 1, 2, 2] (-24) 0)=true := allTailStep23 _ _ 24 4 orb262_03449TreeStep024 orb262_03449TreeTail028
+theorem orb262_03449TreeTail020 : (orb262_03449Cat.drop 20).all (cornerCodeStep50 orb262_03449Cat 3 (fun k=>(orb262_03449Tree.find k).isSome) orb262_03449Pruned 2 [2, 2, 1, 1] [2, 2, 2, 2] [3, 1, 1, 2, 2] (-24) 0)=true := allTailStep23 _ _ 20 4 orb262_03449TreeStep020 orb262_03449TreeTail024
+theorem orb262_03449TreeTail016 : (orb262_03449Cat.drop 16).all (cornerCodeStep50 orb262_03449Cat 3 (fun k=>(orb262_03449Tree.find k).isSome) orb262_03449Pruned 2 [2, 2, 1, 1] [2, 2, 2, 2] [3, 1, 1, 2, 2] (-24) 0)=true := allTailStep23 _ _ 16 4 orb262_03449TreeStep016 orb262_03449TreeTail020
+theorem orb262_03449TreeTail012 : (orb262_03449Cat.drop 12).all (cornerCodeStep50 orb262_03449Cat 3 (fun k=>(orb262_03449Tree.find k).isSome) orb262_03449Pruned 2 [2, 2, 1, 1] [2, 2, 2, 2] [3, 1, 1, 2, 2] (-24) 0)=true := allTailStep23 _ _ 12 4 orb262_03449TreeStep012 orb262_03449TreeTail016
+theorem orb262_03449TreeTail008 : (orb262_03449Cat.drop 8).all (cornerCodeStep50 orb262_03449Cat 3 (fun k=>(orb262_03449Tree.find k).isSome) orb262_03449Pruned 2 [2, 2, 1, 1] [2, 2, 2, 2] [3, 1, 1, 2, 2] (-24) 0)=true := allTailStep23 _ _ 8 4 orb262_03449TreeStep008 orb262_03449TreeTail012
+theorem orb262_03449TreeTail004 : (orb262_03449Cat.drop 4).all (cornerCodeStep50 orb262_03449Cat 3 (fun k=>(orb262_03449Tree.find k).isSome) orb262_03449Pruned 2 [2, 2, 1, 1] [2, 2, 2, 2] [3, 1, 1, 2, 2] (-24) 0)=true := allTailStep23 _ _ 4 4 orb262_03449TreeStep004 orb262_03449TreeTail008
+theorem orb262_03449TreeTail000 : (orb262_03449Cat.drop 0).all (cornerCodeStep50 orb262_03449Cat 3 (fun k=>(orb262_03449Tree.find k).isSome) orb262_03449Pruned 2 [2, 2, 1, 1] [2, 2, 2, 2] [3, 1, 1, 2, 2] (-24) 0)=true := allTailStep23 _ _ 0 4 orb262_03449TreeStep000 orb262_03449TreeTail004
+theorem orb262_03449TreeCoverage : fastCornerIndex30 orb262_03449Cat 3 (keyTreePred50 orb262_03449Tree) orb262_03449Pruned [2, 2, 2, 1, 1] [2, 2, 2, 2] [3, 1, 1, 2, 2] (-24) []=true := by
+ change fastCornerIndex30 orb262_03449Cat 3 (fun E=>(orb262_03449Tree.find (cornerTrit35 E)).isSome) orb262_03449Pruned [2, 2, 2, 1, 1] [2, 2, 2, 2] [3, 1, 1, 2, 2] (-24) []=true
+ rw [fastCornerCode_eq50 orb262_03449Cat 3 (fun k : ℕ=>(orb262_03449Tree.find k).isSome) orb262_03449Pruned [2, 2, 2, 1, 1] [2, 2, 2, 2] [3, 1, 1, 2, 2] (-24) []]
+ exact cornerCodeStep_sound50 _ _ _ _ _ _ _ _ _ _ (allTailZero23 _ _ orb262_03449TreeTail000)
+#print axioms orb262_03449TreeCoverage
+end RHE.CP49
