@@ -1,0 +1,39 @@
+import TreeParts4Batch00_50
+import TreeParts4Batch01_50
+import TreeParts4Batch02_50
+import TreeParts4Batch03_50
+import TreeParts4Batch04_50
+import TreeParts4Batch05_50
+import TreeParts4Batch06_50
+import TreeParts4Batch07_50
+import TreeParts4Batch08_50
+import TreeParts4Batch09_50
+import TreeParts4Batch10_50
+import TreeParts4Batch11_50
+import TreeParts4Batch12_50
+import TreeParts4Batch13_50
+import TreeParts4Batch14_50
+import TreeParts4Batch15_50
+import TreeParts4Batch16_50
+import TreeParts4Batch17_50
+import TreeParts4Batch18_50
+import TreeParts4Batch19_50
+import TreeParts4Batch20_50
+import TreeParts4Batch21_50
+import TreeParts4Batch22_50
+import TreeParts4Batch23_50
+import TreeParts4Batch24_50
+import TreeParts4Batch25_50
+import TreeParts4Batch26_50
+import TreeParts4Batch27_50
+import TreeParts4Batch28_50
+namespace RHE.CP50
+set_option maxHeartbeats 0
+set_option maxRecDepth 30000
+theorem partsTree4_ok50 : treeTableCheck50 partsTree4_50 4=true := by
+  unfold treeTableCheck50
+  rw [allWords4_chunks50]
+  simp only [List.all_append,debtChunk00_ok50,debtChunk01_ok50,debtChunk02_ok50,debtChunk03_ok50,debtChunk04_ok50,debtChunk05_ok50,debtChunk06_ok50,debtChunk07_ok50,debtChunk08_ok50,debtChunk09_ok50,debtChunk10_ok50,debtChunk11_ok50,debtChunk12_ok50,debtChunk13_ok50,debtChunk14_ok50,debtChunk15_ok50,debtChunk16_ok50,debtChunk17_ok50,debtChunk18_ok50,debtChunk19_ok50,debtChunk20_ok50,debtChunk21_ok50,debtChunk22_ok50,debtChunk23_ok50,debtChunk24_ok50,debtChunk25_ok50,debtChunk26_ok50,debtChunk27_ok50,debtChunk28_ok50,Bool.and_self]
+theorem partsCatalogue4tree_ok50 : tableCheck50 partsCatalogue4tree50 4=true := treeTable_sound50 _ _ partsTree4_ok50
+#print axioms partsCatalogue4tree_ok50
+end RHE.CP50

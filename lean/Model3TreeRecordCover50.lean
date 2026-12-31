@@ -1,0 +1,36 @@
+import TreeRecord3Batch00_50
+import TreeRecord3Batch01_50
+import TreeRecord3Batch02_50
+import TreeRecord3Batch03_50
+import TreeRecord3Batch04_50
+import TreeRecord3Batch05_50
+import TreeRecord3Batch06_50
+import TreeRecord3Batch07_50
+import TreeRecord3Batch08_50
+import TreeRecord3Batch09_50
+import TreeRecord3Batch10_50
+import TreeRecord3Batch11_50
+import TreeRecord3Batch12_50
+import TreeRecord3Batch13_50
+import TreeRecord3Batch14_50
+import TreeRecord3Batch15_50
+import TreeRecord3Batch16_50
+import TreeRecord3Batch17_50
+import TreeRecord3Batch18_50
+import TreeRecord3Batch19_50
+import TreeRecord3Batch20_50
+import TreeRecord3Batch21_50
+import TreeRecord3Batch22_50
+import TreeRecord3Batch23_50
+import TreeRecord3Batch24_50
+import GuardB3Final50
+namespace RHE.CP50
+set_option maxHeartbeats 0
+set_option maxRecDepth 30000
+theorem treeRecordB3_ok50 : goodB3_50.all verifyTreeRecords3_50=true := by
+  rw [treeRecordB3_chunks50]
+  simp only [List.all_append,treeRecordB3check00_50,treeRecordB3check01_50,treeRecordB3check02_50,treeRecordB3check03_50,treeRecordB3check04_50,treeRecordB3check05_50,treeRecordB3check06_50,treeRecordB3check07_50,treeRecordB3check08_50,treeRecordB3check09_50,treeRecordB3check10_50,treeRecordB3check11_50,treeRecordB3check12_50,treeRecordB3check13_50,treeRecordB3check14_50,treeRecordB3check15_50,treeRecordB3check16_50,treeRecordB3check17_50,treeRecordB3check18_50,treeRecordB3check19_50,treeRecordB3check20_50,treeRecordB3check21_50,treeRecordB3check22_50,treeRecordB3check23_50,treeRecordB3check24_50,Bool.and_self]
+theorem model3_record_cover50 (v : CoreCase50) (hv : v∈coresEnum50 2 4 canonicalInitial3 6) : v∈records3tree50 :=
+  core_recordTree_cover50 2 4 canonicalInitial3 6 4 2 partsCatalogue4tree50 partsCatalogue2_50 coreTrees3_50 goodB3_50 partsCatalogue4tree_ok50 partsCatalogue2_50_ok treeRecordB3_ok50 v (goodB3_cover_final50 v hv)
+#print axioms model3_record_cover50
+end RHE.CP50
