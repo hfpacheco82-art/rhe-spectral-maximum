@@ -1,0 +1,126 @@
+import Center252Data0051
+import Center252ArmL00_2751
+import Center252ArmR00_2751
+import Center252Pair00_154_00_0051
+import Center252MixBatch03459
+import Center252Pair00_154_00_0251
+import Center252MixBatch03159
+import Center252Pair00_154_00_0451
+import Center252MixBatch02859
+import Center252MixBatch03259
+import Center252Pair00_154_00_0751
+import Center252Pair00_154_00_0851
+import Center252MixBatch03559
+import Center252MixBatch03059
+import Center252MixBatch02959
+import Center252MixBatch03359
+import Center252MixBatch02759
+import Center252MixBatch02659
+import Center252Pair00_154_02_0051
+import Center252Pair00_154_02_0251
+import Center252Pair00_154_02_0451
+import Center252Pair00_154_02_0751
+import Center252Pair00_154_02_0851
+import Center252Pair00_154_04_0051
+import Center252Pair00_154_04_0251
+import Center252Pair00_154_04_0451
+import Center252Pair00_154_04_0751
+import Center252Pair00_154_04_0851
+import Center252Pair00_154_07_0051
+import Center252Pair00_154_07_0251
+import Center252Pair00_154_07_0451
+import Center252Pair00_154_07_0751
+import Center252Pair00_154_07_0851
+import Center252Pair00_154_08_0051
+import Center252Pair00_154_08_0251
+import Center252Pair00_154_08_0451
+import Center252Pair00_154_08_0751
+import Center252Pair00_154_08_0851
+import Center252Data0151
+import Center252ArmL01_2651
+import Center252ArmR01_2651
+import Center252Pair01_69_00_0051
+import CenterReadyPairBatch01759
+import CenterReadyPairBatch01859
+import Center252Pair01_69_02_0451
+import Center252Pair01_69_03_0251
+import Center252Pair01_69_04_0351
+import Center252Pair01_70_00_0351
+import Center252Pair01_70_02_0051
+import Center252Pair01_70_03_0051
+import Center252Pair01_70_03_0451
+import Center252Pair01_71_02_0351
+import Center252Pair01_71_03_0051
+import CenterReadyPairBatch01959
+import Center252Data0251
+import Center252ArmL02_2651
+import Center252ArmR02_2651
+import Center252Pair02_74_03_0351
+import Center252Data0351
+import Center252ArmL03_2551
+import Center252ArmR03_2551
+namespace RHE.CP49
+open RHE.CP50
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem jx252Row00_15451 : histRowGeneral24 targetI252_23 jx252A0051 targetI252_L23 targetI252_R23 rejectCheck28 jx252R00_15451=true := by
+ apply histRow_literal28 _ _ _ _ _ _ jx252ArmDataL00_2751 jx252ArmDataR00_2751 (by exact jx252ArmL00_2751) (by exact jx252ArmR00_2751)
+ simp only [jx252ArmDataL00_2751,jx252ArmDataR00_2751,List.all_cons,List.all_nil,Bool.and_true,jx252Pair00_154_00_0051,jx252Pair00_154_00_0151,jx252Pair00_154_00_0251,jx252Pair00_154_00_0351,jx252Pair00_154_00_0451,jx252Pair00_154_00_0551,jx252Pair00_154_00_0651,jx252Pair00_154_00_0751,jx252Pair00_154_00_0851,jx252Pair00_154_01_0051,jx252Pair00_154_01_0151,jx252Pair00_154_01_0251,jx252Pair00_154_01_0351,jx252Pair00_154_01_0451,jx252Pair00_154_01_0551,jx252Pair00_154_01_0651,jx252Pair00_154_01_0751,jx252Pair00_154_01_0851,jx252Pair00_154_02_0051,jx252Pair00_154_02_0151,jx252Pair00_154_02_0251,jx252Pair00_154_02_0351,jx252Pair00_154_02_0451,jx252Pair00_154_02_0551,jx252Pair00_154_02_0651,jx252Pair00_154_02_0751,jx252Pair00_154_02_0851,jx252Pair00_154_03_0051,jx252Pair00_154_03_0151,jx252Pair00_154_03_0251,jx252Pair00_154_03_0351,jx252Pair00_154_03_0451,jx252Pair00_154_03_0551,jx252Pair00_154_03_0651,jx252Pair00_154_03_0751,jx252Pair00_154_03_0851,jx252Pair00_154_04_0051,jx252Pair00_154_04_0151,jx252Pair00_154_04_0251,jx252Pair00_154_04_0351,jx252Pair00_154_04_0451,jx252Pair00_154_04_0551,jx252Pair00_154_04_0651,jx252Pair00_154_04_0751,jx252Pair00_154_04_0851,jx252Pair00_154_05_0051,jx252Pair00_154_05_0151,jx252Pair00_154_05_0251,jx252Pair00_154_05_0351,jx252Pair00_154_05_0451,jx252Pair00_154_05_0551,jx252Pair00_154_05_0651,jx252Pair00_154_05_0751,jx252Pair00_154_05_0851,jx252Pair00_154_06_0051,jx252Pair00_154_06_0151,jx252Pair00_154_06_0251,jx252Pair00_154_06_0351,jx252Pair00_154_06_0451,jx252Pair00_154_06_0551,jx252Pair00_154_06_0651,jx252Pair00_154_06_0751,jx252Pair00_154_06_0851,jx252Pair00_154_07_0051,jx252Pair00_154_07_0151,jx252Pair00_154_07_0251,jx252Pair00_154_07_0351,jx252Pair00_154_07_0451,jx252Pair00_154_07_0551,jx252Pair00_154_07_0651,jx252Pair00_154_07_0751,jx252Pair00_154_07_0851,jx252Pair00_154_08_0051,jx252Pair00_154_08_0151,jx252Pair00_154_08_0251,jx252Pair00_154_08_0351,jx252Pair00_154_08_0451,jx252Pair00_154_08_0551,jx252Pair00_154_08_0651,jx252Pair00_154_08_0751,jx252Pair00_154_08_0851]
+ all_goals decide
+#print axioms jx252Row00_15451
+end RHE.CP49
+
+namespace RHE.CP49
+open RHE.CP50
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem jx252Row01_6951 : histRowGeneral24 targetI252_23 jx252A0151 targetI252_L23 targetI252_R23 rejectCheck28 jx252R01_6951=true := by
+ apply histRow_literal28 _ _ _ _ _ _ jx252ArmDataL01_2651 jx252ArmDataR01_2651 (by exact jx252ArmL01_2651) (by exact jx252ArmR01_2651)
+ simp only [jx252ArmDataL01_2651,jx252ArmDataR01_2651,List.all_cons,List.all_nil,Bool.and_true,jx252Pair01_69_00_0051,jx252Pair01_69_00_0351,jx252Pair01_69_02_0051,jx252Pair01_69_02_0351,jx252Pair01_69_02_0451,jx252Pair01_69_03_0051,jx252Pair01_69_03_0251,jx252Pair01_69_03_0351,jx252Pair01_69_03_0451,jx252Pair01_69_04_0351]
+ all_goals decide
+#print axioms jx252Row01_6951
+end RHE.CP49
+
+namespace RHE.CP49
+open RHE.CP50
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem jx252Row01_7051 : histRowGeneral24 targetI252_23 jx252A0151 targetI252_L23 targetI252_R23 rejectCheck28 jx252R01_7051=true := by
+ apply histRow_literal28 _ _ _ _ _ _ jx252ArmDataL01_2651 jx252ArmDataR01_2651 (by exact jx252ArmL01_2651) (by exact jx252ArmR01_2651)
+ simp only [jx252ArmDataL01_2651,jx252ArmDataR01_2651,List.all_cons,List.all_nil,Bool.and_true,jx252Pair01_70_00_0351,jx252Pair01_70_02_0051,jx252Pair01_70_02_0351,jx252Pair01_70_03_0051,jx252Pair01_70_03_0351,jx252Pair01_70_03_0451]
+ all_goals decide
+#print axioms jx252Row01_7051
+end RHE.CP49
+
+namespace RHE.CP49
+open RHE.CP50
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem jx252Row01_7151 : histRowGeneral24 targetI252_23 jx252A0151 targetI252_L23 targetI252_R23 rejectCheck28 jx252R01_7151=true := by
+ apply histRow_literal28 _ _ _ _ _ _ jx252ArmDataL01_2651 jx252ArmDataR01_2651 (by exact jx252ArmL01_2651) (by exact jx252ArmR01_2651)
+ simp only [jx252ArmDataL01_2651,jx252ArmDataR01_2651,List.all_cons,List.all_nil,Bool.and_true,jx252Pair01_71_02_0351,jx252Pair01_71_03_0051,jx252Pair01_71_03_0351]
+ all_goals decide
+#print axioms jx252Row01_7151
+end RHE.CP49
+
+namespace RHE.CP49
+open RHE.CP50
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem jx252Row02_7451 : histRowGeneral24 targetI252_23 jx252A0251 targetI252_L23 targetI252_R23 rejectCheck28 jx252R02_7451=true := by
+ apply histRow_literal28 _ _ _ _ _ _ jx252ArmDataL02_2651 jx252ArmDataR02_2651 (by exact jx252ArmL02_2651) (by exact jx252ArmR02_2651)
+ simp only [jx252ArmDataL02_2651,jx252ArmDataR02_2651,List.all_cons,List.all_nil,Bool.and_true,jx252Pair02_74_03_0351]
+ all_goals decide
+#print axioms jx252Row02_7451
+end RHE.CP49
+
+namespace RHE.CP49
+open RHE.CP50
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem jx252Row03_2151 : histRowGeneral24 targetI252_23 jx252A0351 targetI252_L23 targetI252_R23 rejectCheck28 jx252R03_2151=true := by
+ apply histRow_literal28 _ _ _ _ _ _ jx252ArmDataL03_2551 jx252ArmDataR03_2551 (by exact jx252ArmL03_2551) (by exact jx252ArmR03_2551)
+ simp only [jx252ArmDataL03_2551,jx252ArmDataR03_2551,List.all_cons,List.all_nil,Bool.and_true,jx252Pair03_21_00_0251]
+ all_goals decide
+#print axioms jx252Row03_2151
+end RHE.CP49

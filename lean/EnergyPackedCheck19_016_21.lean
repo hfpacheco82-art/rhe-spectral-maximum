@@ -1,0 +1,7 @@
+import EnergyPackedData19_21
+namespace RHE.CP50
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+theorem energyPacked19_016_ok21 : ((energyFastDesc19_21.drop 16).all energyPackedCheck19_21)=true := by decide
+#print axioms energyPacked19_016_ok21
+end RHE.CP50
