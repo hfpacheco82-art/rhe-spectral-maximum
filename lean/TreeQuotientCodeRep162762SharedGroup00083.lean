@@ -1,0 +1,19 @@
+import TreeQuotientCodeRep162762SharedBase00083
+import TreeQuotientCodeRep162762SharedChild000_00083
+import TreeQuotientCodeRep162762SharedChild000_00483
+import TreeQuotientCodeRep162762SharedChild000_00883
+import TreeQuotientCodeRep162762SharedChild000_01283
+import TreeQuotientCodeRep162762SharedChild000_01683
+import TreeQuotientCodeRep162762SharedChild000_02083
+namespace RHE.CP49.PackedLocal6489
+open RHE.CP49 RHE.CP50 RHEStructure
+open scoped Matrix BigOperators
+open Matrix
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+set_option exponentiation.threshold 2048
+theorem rawGroupCheck00083 : (treeGroupSparseChild59 (literalNodes69 6489).r (literalNodes69 6489).c data58.arity (literalNodes69 6489).X sp59) rawGroup00079=true := by
+ change (treeSparseBase59 (literalNodes69 6489).r (literalNodes69 6489).c data58.arity sp59 rawWit00079 && (rawChild000_00079 ++ rawChild000_00179 ++ rawChild000_00279 ++ rawChild000_00379 ++ rawChild000_00479 ++ rawChild000_00579 ++ rawChild000_00679 ++ rawChild000_00779 ++ rawChild000_00879 ++ rawChild000_00979 ++ rawChild000_01079 ++ rawChild000_01179 ++ rawChild000_01279 ++ rawChild000_01379 ++ rawChild000_01479 ++ rawChild000_01579 ++ rawChild000_01679 ++ rawChild000_01779 ++ rawChild000_01879 ++ rawChild000_01979 ++ rawChild000_02079).all (treeGroupChildSparse59 (literalNodes69 6489).r (literalNodes69 6489).c data58.arity sp59.cnt rawWit00079))=true
+ simp only [List.all_append,rawBaseCheck00083,rawChildCheck000_00083,rawChildCheck000_00183,rawChildCheck000_00283,rawChildCheck000_00383,rawChildCheck000_00483,rawChildCheck000_00583,rawChildCheck000_00683,rawChildCheck000_00783,rawChildCheck000_00883,rawChildCheck000_00983,rawChildCheck000_01083,rawChildCheck000_01183,rawChildCheck000_01283,rawChildCheck000_01383,rawChildCheck000_01483,rawChildCheck000_01583,rawChildCheck000_01683,rawChildCheck000_01783,rawChildCheck000_01883,rawChildCheck000_01983,rawChildCheck000_02083,Bool.true_and]
+#print axioms rawGroupCheck00083
+end RHE.CP49.PackedLocal6489

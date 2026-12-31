@@ -1,0 +1,16 @@
+import TreeLocalThreshold90
+import TreeQuotientCodeRep162862Base73
+import TreeLocalParts73
+namespace RHE.CP49.PackedLocal2244
+open RHE.CP49 RHE.CP50 RHEStructure
+open scoped Matrix BigOperators
+open Matrix
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+set_option exponentiation.threshold 2048
+theorem litGroup00473 : ((data58.gs.drop 4).take 1).all (treeGroupSparseChild59 (literalNodes69 2244).r (literalNodes69 2244).c data58.arity (literalNodes69 2244).X sp59)=true := by
+ have h : ((data58.gs.drop 4).take 1).all (treeGroupThreshold90 (literalNodes69 2244).r (literalNodes69 2244).c data58.arity (literalNodes69 2244).X sp59)=true := by decide
+ rw [show treeGroupThreshold90 (literalNodes69 2244).r (literalNodes69 2244).c data58.arity (literalNodes69 2244).X sp59 = treeGroupSparseChild59 (literalNodes69 2244).r (literalNodes69 2244).c data58.arity (literalNodes69 2244).X sp59 from funext (treeGroupThreshold_eq90 _ _ _ _ _)] at h
+ exact h
+#print axioms litGroup00473
+end RHE.CP49.PackedLocal2244
