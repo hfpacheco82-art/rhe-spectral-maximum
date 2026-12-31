@@ -1,0 +1,22 @@
+import BigCore3Batch00_50
+import BigCore3Batch01_50
+import BigCore3Batch02_50
+import BigCore3Batch03_50
+import BigCore3Batch04_50
+import BigCore3Batch05_50
+import BigCore3Batch06_50
+import BigCore3Batch07_50
+import BigCore3Batch08_50
+import BigCore3Batch09_50
+namespace RHE.CP50
+set_option maxHeartbeats 0
+set_option maxRecDepth 30000
+theorem bigCore3_ok50 : bigArmsChunks50.all bigChunkCheck3_50=true := by
+  unfold bigArmsChunks50
+  simp only [List.all_cons,List.all_nil,bigCore3check00_50,bigCore3check01_50,bigCore3check02_50,bigCore3check03_50,bigCore3check04_50,bigCore3check05_50,bigCore3check06_50,bigCore3check07_50,bigCore3check08_50,bigCore3check09_50,bigCore3check10_50,bigCore3check11_50,bigCore3check12_50,bigCore3check13_50,bigCore3check14_50,bigCore3check15_50,bigCore3check16_50,bigCore3check17_50,bigCore3check18_50,bigCore3check19_50,bigCore3check20_50,bigCore3check21_50,bigCore3check22_50,bigCore3check23_50,bigCore3check24_50,bigCore3check25_50,bigCore3check26_50,bigCore3check27_50,bigCore3check28_50,bigCore3check29_50,bigCore3check30_50,bigCore3check31_50,bigCore3check32_50,bigCore3check33_50,bigCore3check34_50,bigCore3check35_50,bigCore3check36_50,bigCore3check37_50,bigCore3check38_50,bigCore3check39_50,Bool.and_self]
+theorem treeRecordB3check12_50 : treeRecordB3chunk12_50.all verifyTreeRecords3_50=true := by
+  change (verifyTreeRecords3_50 bigB3_50 && true)=true
+  rw [Bool.and_true]
+  exact coreBrecordTree_chunk_check50 2 4 canonicalInitial3 bigB3_50 6 4 2 partsCatalogue4tree50 partsCatalogue2_50 coreTrees3_50 bigArmsChunks50 bigArms3_eq50 (by decide) (by decide) (by decide) bigCore3_ok50
+#print axioms treeRecordB3check12_50
+end RHE.CP50
